@@ -1,0 +1,20 @@
+[project]
+name = "agent-cli"
+version = "0.1.0"
+description = "Educational command-line agent client demonstrating ReAct pattern"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "openai>=1.0.0",
+    "python-dotenv>=1.0.0",
+    "python-pptx>=0.6.21",
+]
+
+[tool.uv]
+dev-dependencies = [
+    "mcp[cli]",
+    "pylint",
+    "mypy",
+    "pytest",
+    "pytest-asyncio",
+]
